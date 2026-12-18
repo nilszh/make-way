@@ -1,0 +1,43 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - Cars ahead
+        - Oncoming traffic
+        - Cross traffic
+        - Mission broke while the siren was on
+        - HUD / Ctrl + J
+        - Game crash
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where / which mission?
+      description: For example the mission name, or what kind of junction.
+  - type: input
+    id: version
+    attributes:
+      label: Make Way version and game build
+      placeholder: Make Way 1.0, game build 1.0.2.1
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: vise.log
+      description: Set debug_log = true in CONFIG, reproduce the problem, then paste the siren-yield lines from vise.log or attach the file.
+      render: text
