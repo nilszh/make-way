@@ -1,5 +1,11 @@
 # Make Way – traffic yields to your siren
 
+A VISE Luau script for VODKA. Turn on your siren and traffic around you reacts as it should: cars ahead
+pull aside, oncoming traffic slows down and keeps right, and cross traffic stops at the junction until
+you are through.
+
+![Make Way](make-way-cover.png)
+
 <p align="center">
   <a href="https://github.com/nilszh/make-way/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/nilszh/make-way?style=flat-square&color=2b3240&label=release"></a>
   <img alt="GTA VI 1.0.2.1" src="https://img.shields.io/badge/GTA%20VI-1.0.2.1-E81B2C?style=flat-square">
@@ -8,12 +14,6 @@
   <img alt="Controls: automatic" src="https://img.shields.io/badge/controls-automatic-2b3240?style=flat-square">
   <a href="https://github.com/nilszh/make-way/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/nilszh/make-way?style=flat-square&color=2b3240&label=license"></a>
 </p>
-
-A VISE Luau script for VODKA. Turn on your siren and traffic around you reacts as it should: cars ahead
-pull aside, oncoming traffic slows down and keeps right, and cross traffic stops at the junction until
-you are through.
-
-![Make Way](make-way-cover.png)
 
 **Download:** [latest release](https://github.com/nilszh/make-way/releases/latest) (`Make-Way-v1.0.zip`)
 
